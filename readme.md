@@ -1,3 +1,5 @@
+Deployment on vercel 
+https://e-commerce-web-app-mauve-nu.vercel.app
 
 E-Commerce Shopping web App
 A modern, responsive e‑commerce web application built with HTML, CSS, and JavaScript.
